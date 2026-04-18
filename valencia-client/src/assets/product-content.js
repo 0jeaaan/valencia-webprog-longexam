@@ -1,0 +1,191 @@
+const products = [
+  // DAILY ESSENTIALS
+  {
+    name: 'canvas-tote-bag',
+    title: 'Canvas Tote Bag',
+    category: 'Daily Essentials',
+    price: 'PHP 549',
+    stock: 'In stock',
+    image: 'bag.jpeg',
+    content: [
+      'The perfect companion for your campus journey. This durable canvas tote bag features premium quality and is designed to carry everything you need for a day of classes.',
+      'Made from eco-friendly canvas material with reinforced stitching and strong handles, this bag offers excellent durability and comfort.',
+      'Spacious enough for textbooks, laptops, notebooks, and personal items. The timeless design makes it perfect for both academic and casual use around campus.',
+    ],
+  },
+  {
+    name: 'pencil-case-organizer',
+    title: 'Pencil Case & Pouch Organizer',
+    category: 'Daily Essentials',
+    price: 'PHP 349',
+    stock: 'In stock',
+    image: 'Pencil case.jpeg',
+    content: [
+      'Keep all your writing tools and small essentials organized in one convenient pouch. Perfect for storing pens, pencils, erasers, and other daily items.',
+      'Durable fabric construction with multiple compartments and a secure zipper closure. Lightweight and easy to carry in your bag or backpack.',
+      'Great for students who want quick access to their supplies. Available in various colors to match your personal style.',
+    ],
+  },
+  {
+    name: 'insulated-tumbler',
+    title: 'Insulated Tumbler & Water Bottle',
+    category: 'Daily Essentials',
+    price: 'PHP 649',
+    stock: 'In stock',
+    image: 'tumbler.jpg',
+    content: [
+      'Keep your beverages at the perfect temperature with this premium insulated tumbler. Double-wall vacuum insulation keeps drinks hot or cold for hours.',
+      'Features a secure leak-proof lid and ergonomic design. Fits in most cup holders and backpack side pockets for convenient carrying.',
+      'Perfect for coffee, tea, water, or any beverage. The durable stainless steel construction ensures this tumbler will be your reliable companion throughout your campus years.',
+    ],
+  },
+  {
+    name: 'id-lanyard-holder',
+    title: 'ID Lanyard & Badge Holder',
+    category: 'Daily Essentials',
+    price: 'PHP 199',
+    stock: 'In stock',
+    image: 'Card holder.jpeg',
+    content: [
+      'Essential campus accessory for carrying your ID card and access badges. Features a retractable design or fixed lanyard based on your preference.',
+      'Durable material construction with secure clip attachment. Easy to detach for scanning or presenting credentials.',
+      'Simple enough for daily use and sturdy enough for a full semester. Great value for money and a must-have for every student.',
+    ],
+  },
+  {
+    name: 'card-holder-wallet',
+    title: 'Card Holder & Slim Wallet',
+    category: 'Daily Essentials',
+    price: 'PHP 299',
+    stock: 'In stock',
+    image: 'Card holder.jpeg',
+    content: [
+      'Compact and stylish card holder perfect for keeping your ID, student pass, and important cards in one place. Slim design fits easily in your pocket.',
+      'Made from quality materials that protect your cards from damage. Multiple card slots for organization and easy access.',
+      'Lightweight and portable, making it ideal for students who prefer minimal carrying items. Perfect complement to your daily essentials.',
+    ],
+  },
+  {
+    name: 'compact-umbrella',
+    title: 'Compact Umbrella',
+    category: 'Daily Essentials',
+    price: 'PHP 499',
+    stock: 'In stock',
+    image: 'umbrella.webp',
+    content: [
+      'Never let rainy campus days slow you down with this compact, lightweight umbrella. Easy to carry in your backpack or bag for unexpected showers.',
+      'Features a sturdy canopy that provides excellent coverage and protection from the elements. The compact design makes it perfect for commuting between classes.',
+      'Durable construction with a comfortable grip handle. Essential item for every student\'s backpack during monsoon season!',
+    ],
+  },
+
+  // STUDY SUPPLIES
+  {
+    name: 'spiral-notebook',
+    title: 'Spiral Notebook',
+    category: 'Study Supplies',
+    price: 'PHP 149',
+    stock: 'In stock',
+    image: 'notebook.jpeg',
+    content: [
+      'Perfect for class notes and quick jottings. This spiral-bound notebook features quality paper that handles pen and pencil well.',
+      'Convenient spiral binding allows you to flip pages easily and keep the notebook flat on your desk. Durable cover protects your notes.',
+      'Ideal for lectures, reminders, and daily note-taking. Available in lined, dotted, and grid options depending on your preference.',
+    ],
+  },
+  {
+    name: 'binder-refill-papers',
+    title: 'Binder & Refill Papers',
+    category: 'Study Supplies',
+    price: 'PHP 399',
+    stock: 'In stock',
+    image: 'Binder + refill papers.jpeg',
+    content: [
+      'Complete study package with a durable binder and quality refill paper. Organize your notes by subject and date for easy reference.',
+      'Heavy-duty binder mechanism keeps papers secure and prevents loss. Includes multiple sets of high-quality refill paper.',
+      'Perfect for students who need to keep organized notes throughout the semester. Easy to add or remove pages as needed.',
+    ],
+  },
+  {
+    name: 'sticky-notes-tabs',
+    title: 'Sticky Notes & Page Markers',
+    category: 'Study Supplies',
+    price: 'PHP 179',
+    stock: 'In stock',
+    image: 'Sticky notes.jpeg',
+    content: [
+      'Essential study companion with colorful sticky notes and repositionable tabs. Perfect for marking important sections in textbooks and notes.',
+      'Features multiple colors and sizes for different marking needs. Adhesive is strong enough to hold but doesn\'t damage paper.',
+      'Great for exam prep, organizing information, and quick reminders. A must-have for every serious student\'s study kit.',
+    ],
+  },
+  {
+    name: 'highlighters-set',
+    title: 'Highlighters & Mildliners Set',
+    category: 'Study Supplies',
+    price: 'PHP 249',
+    stock: 'In stock',
+    image: 'Highlighters.webp',
+    content: [
+      'Set of vibrant highlighters and pastel mildliners for color-coding your notes and study materials. Perfect for visual learners.',
+      'Smooth ink flow with bright, transparent colors that don\'t bleed through paper. Comfortable grip for extended study sessions.',
+      'Ideal for organizing information by topic, importance, or subject. Make your notes more engaging and easier to review.',
+    ],
+  },
+  {
+    name: 'ballpen-set',
+    title: 'Ballpens & Fine Tip Pens Set',
+    category: 'Study Supplies',
+    price: 'PHP 199',
+    stock: 'In stock',
+    image: 'Ballpens.jpeg',
+    content: [
+      'Quality set of gel pens and fine-tip ballpens for smooth, reliable writing. Perfect for taking notes in class and exams.',
+      'Consistent ink flow ensures clear, readable writing every time. Comfortable grip design reduces hand fatigue during long study sessions.',
+      'Available in multiple colors for color-coding and organization. Essential writing tools for every student.',
+    ],
+  },
+
+  // CAMPUS APPAREL
+  {
+    name: 'basic-tshirt',
+    title: 'Basic T-Shirt (Unisex)',
+    category: 'Campus Apparel',
+    price: 'PHP 499',
+    stock: 'In stock',
+    image: 'collared_shirt.jpg',
+    content: [
+      'Comfortable and versatile basic t-shirt perfect for everyday campus wear. Available in oversized and fitted options.',
+      'Made from premium cotton blend that\'s breathable and durable. High-quality stitching ensures longevity through frequent washing.',
+      'Perfect base layer for building various outfits. Available in multiple colors to match any campus style preference.',
+    ],
+  },
+  {
+    name: 'hoodie-sweatshirt',
+    title: 'Hoodie & Sweatshirt',
+    category: 'Campus Apparel',
+    price: 'PHP 1,299',
+    stock: 'In stock',
+    image: 'black_hoodie.avif',
+    content: [
+      'Perfect for chilly campus mornings and casual hangouts. This comfortable hoodie features a warm fleece lining and kangaroo pockets.',
+      'Made from soft, breathable cotton blend with quality construction. Adjustable drawstring hood provides extra comfort and style.',
+      'Available in multiple colors and sizes. The ultimate comfortable piece for any campus wardrobe.',
+    ],
+  },
+  {
+    name: 'cap-beanie',
+    title: 'Cap & Beanie',
+    category: 'Campus Apparel',
+    price: 'PHP 349',
+    stock: 'In stock',
+    image: 'cap.jpeg',
+    content: [
+      'Stylish headwear to complete your campus look. Available in classic caps and cozy beanies for different weather.',
+      'Quality construction with comfortable fit and durable materials. Perfect for protecting from sun or staying warm in cold weather.',
+      'Great for showing your campus pride or expressing personal style. An essential accessory for every student.',
+    ],
+  },
+];
+
+export default products;
