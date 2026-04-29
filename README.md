@@ -53,7 +53,7 @@ cd surname-long-exam
 Install dependencies inside the client app:
 
 ```bash
-cd surname-client
+cd valencia-client
 npm install
 ```
 
@@ -134,9 +134,10 @@ git push
 ## Current File Structure
 
 ```text
-long-exam1/
+valencia-webprog-longexam/
 ├── README.md
-└── robles-client/
+├── ENHANCEMENTS_SUMMARY.md
+└── valencia-client/
     ├── .gitignore
     ├── eslint.config.js
     ├── index.html
@@ -156,7 +157,19 @@ long-exam1/
         │   ├── vite.svg
         │   ├── img/
         │   │   ├── nu_bulldogex_banner.jpg
-        │   │   └── nubdexchange_logo.png
+        │   │   ├── nubdexchange_logo.png
+        │   │   ├── collared_shirt.jpg
+        │   │   ├── black_hoodie.avif
+        │   │   ├── cap.jpeg
+        │   │   ├── bag.jpeg
+        │   │   ├── tumbler.jpg
+        │   │   ├── umbrella.webp
+        │   │   ├── notebook.jpeg
+        │   │   ├── Pencil case.jpeg
+        │   │   ├── Binder + refill papers.jpeg
+        │   │   ├── Sticky notes.jpeg
+        │   │   ├── Highlighters.webp
+        │   │   └── Ballpens.jpeg
         │   └── styles/
         │       └── index.css
         ├── components/
@@ -175,9 +188,10 @@ long-exam1/
             │   └── SignUpPage.jsx
             └── LandingPages/
                 ├── AboutPage.jsx
+                ├── HomePage.jsx
                 ├── ProductListPage.jsx
                 ├── ProductPage.jsx
-                └── HomePage.jsx
+                └── NotFoundPage.jsx
 ```
 
 ## Notes
